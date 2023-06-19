@@ -1,0 +1,30 @@
+Apple Inc.
+AAPL
+Information Technology
+Microsoft Corp
+MSFT
+Information Technology
+Nvidia Corp
+NVDA
+Information Technology
+Broadcom Inc
+AVGO
+Information Technology
+Salesforce, Inc.
+CRM
+Information Technology
+Cisco Systems Inc
+CSCO
+Information Technology
+Accenture plc A
+ACN
+Information Technology
+Adobe Inc.
+ADBE
+Information Technology
+Advanced Micro Devices
+AMD
+Information Technology
+Oracle Corp
+ORCL
+Information Technology
