@@ -83,7 +83,7 @@ A two-person project for the course **INF1032** (PUC-Rio), 2023.
 - Markowitz portfolio optimization and ARIMA forecasting (`backtest/selection.jl`, `backtest/prediction.jl`)
 - Portfolio backtests using the LSTM forecasts, compared with the S&P 500 (`backtest/backtest.jl`)
 
-Original repository: [PHamacher/previsao-acoes](https://github.com/PHamacher/previsao-acoes).
+The project started in a repository created by Pedro Hamacher. This repository keeps its full commit history.
 
 ## License
 
